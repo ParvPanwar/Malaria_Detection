@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Local dataset and downloaded archives
+cell_images/
+archive.zip
+
+# Generated outputs
+gradcam_results/
+
